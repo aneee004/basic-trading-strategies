@@ -1,0 +1,21 @@
+ticker,rows_raw,rows_clean,start,end,qc_issues
+AAPL,3772,3772,2010-12-20,2025-12-17,contains_na
+MSFT,3772,3772,2010-12-20,2025-12-17,contains_na
+AMZN,3772,3772,2010-12-20,2025-12-17,contains_na
+GOOGL,3772,3772,2010-12-20,2025-12-17,contains_na
+META,3416,3416,2012-05-18,2025-12-17,contains_na; ret_outlier_gt_25pct
+JPM,3772,3772,2010-12-20,2025-12-17,contains_na
+JNJ,3772,3772,2010-12-20,2025-12-17,contains_na
+V,3772,3772,2010-12-20,2025-12-17,contains_na
+PG,3772,3772,2010-12-20,2025-12-17,contains_na
+NVDA,3772,3772,2010-12-20,2025-12-17,contains_na; ret_outlier_gt_25pct
+UNH,3772,3772,2010-12-20,2025-12-17,contains_na
+HD,3772,3772,2010-12-20,2025-12-17,contains_na
+MA,3772,3772,2010-12-20,2025-12-17,contains_na
+BAC,3772,3772,2010-12-20,2025-12-17,contains_na
+XOM,3772,3772,2010-12-20,2025-12-17,contains_na
+PFE,3772,3772,2010-12-20,2025-12-17,contains_na
+KO,3772,3772,2010-12-20,2025-12-17,contains_na
+DIS,3772,3772,2010-12-20,2025-12-17,contains_na
+VZ,3772,3772,2010-12-20,2025-12-17,contains_na
+INTC,3772,3772,2010-12-20,2025-12-17,contains_na; ret_outlier_gt_25pct
